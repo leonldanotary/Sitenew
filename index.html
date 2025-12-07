@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/files/FAVICO.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leon LDA Services & Notary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              brand: {
+                burgundy: '#4A0404', // Deep, rich burgundy
+                burgundyLight: '#7F1D1D',
+                gold: '#C59D5F', // Metallic gold
+                goldLight: '#E6C896',
+                cream: '#F9F7F2', // High-end paper feel
+                navy: '#111827'
+              }
+            },
+            boxShadow: {
+              'gold': '0 4px 14px 0 rgba(197, 157, 95, 0.39)',
+              'glow': '0 0 20px rgba(197, 157, 95, 0.5)',
+              'card': '0 10px 30px -5px rgba(0, 0, 0, 0.1)'
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'shine': 'shine 3s infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              shine: {
+                '0%': { transform: 'translateX(-100%) skewX(-15deg)' },
+                '50%, 100%': { transform: 'translateX(200%) skewX(-15deg)' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.292.0",
+    "react/": "https://aistudiocdn.com/react@^18.2.0/",
+    "react": "https://aistudiocdn.com/react@^18.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^18.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^18.2.0",
+    "react-helmet-async": "https://aistudiocdn.com/react-helmet-async@^2.0.4"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-cream text-gray-900">
+    <div id="root"></div>
+  </body>
+</html>
